@@ -6,7 +6,7 @@
 //   PUT  /api/v1/instances/{id}/webhook    -> set webhook URL
 //   GET  /api/v1/instances/{id}/qrcode     -> fetch QR Code to scan
 //
-// Creating an instance debits your balance (activation fee + prorate).
+// Creating an instance returns the new instance payload.
 //
 // Run: node create-instance.js my-instance
 
